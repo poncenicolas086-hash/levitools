@@ -1,7 +1,7 @@
 {
-  "version": "2.5.3",
-  "version_android": "2.5.3",
-  "link_pc": "https://github.com/poncenicolas086-hash/levitools/releases/download/v2.5.3/levitools_installer.exe",
-  "link_android": "https://github.com/poncenicolas086-hash/levitools/releases/download/v2.5.3/LEVITOOLS.apk",
-  "novedades": "• Se quitó la carpeta de salida\n• Se optimizó el proceso de descarga\n• Se aumentó la velocidad de descarga\n• Se corrigió la descarga duplicada de videos\n• Las descargas van a descargas/videos, gifs y mp3\n• Instalador nuevo para PC\n• La actualización se descarga e instala desde la app\n• Se corrigió el aviso de actualización en Android\n• Pantalla de carga animada en PC\n• Se renombró VIDEOWNLOAD\n• Seguime en X: @leviquemero"
+  "version": "2.5.4",
+  "version_android": "2.5.4",
+  "link_pc": "https://github.com/poncenicolas086-hash/levitools/releases/download/v2.5.4/levitools_installer.exe",
+  "link_android": "https://github.com/poncenicolas086-hash/levitools/releases/download/v2.5.4/LEVITOOLS.apk",
+  "novedades": "• Se quitó la carpeta de salida\n• Se optimizó el proceso de descarga\n• Se aumentó la velocidad de descarga\n• Se corrigió la descarga duplicada de videos\n• Las descargas van a descargas/videos, gifs y mp3\n• Instalador nuevo para PC\n• La actualización se descarga e instala desde la app\n• Se corrigió el aviso de actualización en Android\n• Pantalla de carga animada dentro de la misma ventana\n• Se renombró VIDEOWNLOAD\n• Seguime en X: @leviquemero"
 }
